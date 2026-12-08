@@ -1,0 +1,23 @@
+CREATE DATABASE IF NOT EXISTS youth_for_youth CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE youth_for_youth;
+CREATE TABLE IF NOT EXISTS admins (
+ id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(120) NOT NULL,
+ email VARCHAR(190) NOT NULL UNIQUE,
+ password_hash VARCHAR(255) NOT NULL,
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+CREATE TABLE IF NOT EXISTS members (
+ id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ full_name VARCHAR(120) NOT NULL,
+ email VARCHAR(190) NOT NULL UNIQUE,
+ phone VARCHAR(30) NOT NULL,
+ county VARCHAR(100) NOT NULL,
+ constituency VARCHAR(100) NULL,
+ gender ENUM('Female','Male','Other','Prefer not to say') NOT NULL,
+ interest VARCHAR(100) NULL,
+ message VARCHAR(1500) NULL,
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+ INDEX idx_members_created (created_at),
+ INDEX idx_members_county (county)
+) ENGINE=InnoDB;

@@ -1,0 +1,2 @@
+<footer class="site-footer"><div class="container footer-row"><div><a class="brand footer-brand" href="<?= BASE_URL ?>/index.php"><span class="brand-mark">Y4Y</span><span>Youth For Youth</span></a><p>Empowering Youth. Transforming Communities.</p></div><div><a href="<?= BASE_URL ?>/privacy.php">Privacy notice</a><p>© <?= date('Y') ?> Youth For Youth. All rights reserved.</p></div></div></footer>
+<script src="<?= BASE_URL ?>/assets/js/main.js"></script></body></html>

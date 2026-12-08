@@ -1,0 +1,12 @@
+<?php require_once __DIR__.'/config/config.php'; $pageTitle='Empowering Youth'; require __DIR__.'/includes/header.php'; ?>
+<main>
+<section class="hero"><div class="container hero-inner"><p class="eyebrow">A movement for a stronger generation</p><h1>Empowering Youth.<br><span>Transforming Communities.</span></h1><p class="hero-copy">Youth For Youth brings young people together to access opportunities, develop leadership, build skills and turn ideas into positive action.</p><div class="actions"><a class="btn btn-gold" href="register.php">Become a Member</a><a class="btn btn-outline" href="about.php">Discover Our Mission</a></div><p class="hero-small">Your voice matters. Your ideas matter. Your future matters.</p></div></section>
+<section class="section"><div class="container split"><div><p class="eyebrow dark">Who We Are</p><h2>Young people are not just the leaders of tomorrow.</h2></div><div><p>They are innovators, problem-solvers and leaders today. Youth For Youth is a youth-driven initiative focused on connecting young people with skills, mentorship, opportunities and platforms to make a difference.</p><a class="text-link" href="about.php">Learn more about us →</a></div></div></section>
+<section class="section section-soft"><div class="container"><div class="section-heading"><p class="eyebrow dark">What We Stand For</p><h2>Creating opportunities for every young person</h2><p>Our focus areas help young people grow and contribute to their communities.</p></div><div class="cards">
+<article class="card"><span class="number">01</span><h3>Education & Skills</h3><p>Encouraging learning, digital skills and personal development.</p></article>
+<article class="card"><span class="number">02</span><h3>Entrepreneurship</h3><p>Supporting creativity, innovation and youth-led businesses.</p></article>
+<article class="card"><span class="number">03</span><h3>Leadership</h3><p>Developing responsible leaders who can positively influence society.</p></article>
+<article class="card"><span class="number">04</span><h3>Community Development</h3><p>Bringing young people together to address local challenges.</p></article>
+</div></div></section>
+<section class="cta"><div class="container"><p class="eyebrow">Be part of the change</p><h2>Your generation. Your ideas. Your impact.</h2><p>Join young people working towards a better future.</p><a class="btn btn-gold" href="register.php">Register Today</a></div></section>
+</main><?php require __DIR__.'/includes/footer.php'; ?>
